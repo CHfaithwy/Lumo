@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="assets/image.png" alt="Lumo logo" width="360">
 </p>
@@ -20,7 +22,7 @@ pip install -e .
 lumo --help
 ```
 
-如果你修改了项目源码，通常不需要重新安装；如果修改了 `pyproject.toml` 里的依赖或命令入口，再重新执行一次：
+如果你修改了项目源码，通常不需要重新安装；如果修改了 `pyproject.toml` 里的依赖或命令入口（`[project.scripts]`），再重新执行一次：
 
 ```bash
 pip install -e .
@@ -198,6 +200,3 @@ Lumo 会在当前工作区下创建 `.lumo/` 目录，用来保存本地运行�
   skills/      人工 Skill 与 Trace2Skill 生成的 learned Skill
   python-env/  普通 Python shell 命令使用的工作区隔离环境
 ```
-
-
-
